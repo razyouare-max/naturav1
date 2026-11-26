@@ -1,0 +1,6 @@
+{
+  "name": "Natura Tour & Travel — Paket Wisata Batam",
+  "description": "Travel agent terpercaya di Kota Batam, Kepulauan Riau. Menyediakan paket wisata 2D1N private group dan rombongan, transportasi mobil AC private yang bersih dan nyaman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
